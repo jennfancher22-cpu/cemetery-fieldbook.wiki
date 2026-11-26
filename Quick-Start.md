@@ -13,7 +13,8 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 5. **Optional:** Open **Connect cloud storage** and sign in to your OneDrive account. To use more than one device, complete **Set up device sync**.
 6. Select **Finish setup**. The Getting Started section closes.
 
-![First-device Getting Started steps](images/setup-first-device.png)
+
+> <img width="500" alt="First-device setup" src="https://github.com/user-attachments/assets/ebd6285a-cd82-44ca-a8bf-9b35e74735bb" />
 
 *Example of the first-device setup screen after the GEDCOM has been imported. Your steps will show as completed as you proceed.*
 
@@ -27,7 +28,8 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 4. Complete **Set up device sync** and let Fieldbook retrieve your existing records.
 5. Select **Finish setup**. Check that both devices show the same burial count and **Sync ON**.
 
-![Second-device setup path](images/setup-second-device.png)
+> <img width="350" alt="Second-device setup" src="https://github.com/user-attachments/assets/b8ec4f51-7410-4321-9524-7ed841922762" />
+
 
 *Example of the second-device setup screen after cloud connection and device setup. Your screen may show earlier steps until setup is complete.*
 
