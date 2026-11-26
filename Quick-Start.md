@@ -1,27 +1,27 @@
-# Cemetery Fieldbook — Quick Start
+# GraveHopper — Quick Start
 
 Find family graves, keep track of cemetery visits, and record discoveries alongside your family tree.
 
-**Before you begin:** Export a **GEDCOM (.ged)** from your genealogy program. Fieldbook reads your GEDCOM; it does not change your original family tree. Initial testing used **Family Tree Maker**, **Chrome on Windows**, **Android**, and optional **OneDrive** synchronization.
+**Before you begin:** Export a **GEDCOM (.ged)** from your genealogy program. GraveHopper reads your GEDCOM; it does not change your original family tree. Initial testing used **Family Tree Maker**, **Chrome on Windows**, **Android**, and optional **OneDrive** synchronization.
 
-## Before Step 1: Open Fieldbook
+## Before Step 1: Open GraveHopper
 
-1. On your computer or Android phone, open **[Cemetery Fieldbook](https://jennfancher22-cpu.github.io/cemetery-fieldbook/)** in Chrome.
-2. To use Fieldbook regularly on Android, add it to your home screen:
+1. On your computer or Android phone, open **[GraveHopper](https://jennfancher22-cpu.github.io/cemetery-fieldbook/)** in Chrome.
+2. To use GraveHopper regularly on Android, add it to your home screen:
    - Open the app link in **Chrome**.
    - Tap Chrome's **three-dot menu** (⋮).
    - Choose **Add to Home screen** or **Install app** (the wording may vary).
    - Follow the prompts to install or add the shortcut.
-   - Open **Cemetery Fieldbook** from your phone's home screen next time.
+   - Open **GraveHopper** from your phone's home screen next time.
 3. If you use both a computer and phone, set up the **first** device with your GEDCOM before connecting the second.
 
-**No Play Store download is needed.** Fieldbook is a web app. You can also use it in the browser without adding an icon.
+**No Play Store download is needed.** GraveHopper is a web app. You can also use it in the browser without adding an icon.
 
 ---
 
 ## 1. Set up your first device
 
-1. Open Cemetery Fieldbook and choose **Start with my family tree** in **Getting Started**.
+1. Open GraveHopper and choose **Start with my family tree** in **Getting Started**.
 2. Open **Choose your GEDCOM** and select your exported `.ged` file.
 3. Open **Choose your Home Person** and select yourself (or the person whose family relationships you want shown).
 4. Open **Import burial records**, review the preview, and select **Import**.
@@ -38,9 +38,9 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 ## 2. Add a second device (optional)
 
 1. First, make sure your first device is **Cloud connected** and **Sync ON**.
-2. Open Fieldbook on the second device and choose **I already use Fieldbook on another device**.
+2. Open GraveHopper on the second device and choose **I already use GraveHopper on another device**.
 3. Choose **Connect cloud storage** and sign in to the **same OneDrive account**.
-4. Complete **Set up device sync** and let Fieldbook retrieve your existing records.
+4. Complete **Set up device sync** and let GraveHopper retrieve your existing records.
 5. Select **Finish setup**. Check that both devices show the same burial count and **Sync ON**.
 
 > <img width="350" alt="Second-device setup" src="https://github.com/user-attachments/assets/b8ec4f51-7410-4321-9524-7ed841922762" />
@@ -60,9 +60,9 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 
 ## Need help?
 
-**Sync ON** means automatic synchronization is enabled. **RETRYING** means a temporary connection issue. **PAUSED** means Fieldbook needs to verify or review a change; open **Sync needs attention** for instructions.
+**Sync ON** means automatic synchronization is enabled. **RETRYING** means a temporary connection issue. **PAUSED** means GraveHopper needs to verify or review a change; open **Sync needs attention** for instructions.
 
 ---
-[Home](Home) · [Using Fieldbook](Using-Fieldbook) · [Help & Troubleshooting](Help-and-Troubleshooting)
+[Home](Home) · [Using GraveHopper](Using-GraveHopper) · [Help & Troubleshooting](Help-and-Troubleshooting)
 
-*Screenshots show real Fieldbook screens and may show an earlier version. Tested with Family Tree Maker GEDCOMs, Chrome on Windows, Android, and optional OneDrive sync; other combinations have not yet been verified.*
+*Screenshots show real GraveHopper screens and may show an earlier version. Tested with Family Tree Maker GEDCOMs, Chrome on Windows, Android, and optional OneDrive sync; other combinations have not yet been verified.*
