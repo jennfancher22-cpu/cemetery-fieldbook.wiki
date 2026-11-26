@@ -33,7 +33,7 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 
 *Example of the first-device setup screen after the GEDCOM has been imported. Your steps will show as completed as you proceed.*
 
-**Only using one device?** You can finish without OneDrive. Fieldbook will work locally.
+**Only using one device?** You can finish without OneDrive. GraveHopper will work locally.
 
 ## 2. Add a second device (optional)
 
