@@ -4,6 +4,21 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 
 **Before you begin:** Export a **GEDCOM (.ged)** from your genealogy program. Fieldbook reads your GEDCOM; it does not change your original family tree. Initial testing used **Family Tree Maker**, **Chrome on Windows**, **Android**, and optional **OneDrive** synchronization.
 
+## Before Step 1: Open Fieldbook
+
+1. On your computer or Android phone, open **[Cemetery Fieldbook](https://jennfancher22-cpu.github.io/cemetery-fieldbook/)** in Chrome.
+2. To use Fieldbook regularly on Android, add it to your home screen:
+   - Open the app link in **Chrome**.
+   - Tap Chrome's **three-dot menu** (⋮).
+   - Choose **Add to Home screen** or **Install app** (the wording may vary).
+   - Follow the prompts to install or add the shortcut.
+   - Open **Cemetery Fieldbook** from your phone's home screen next time.
+3. If you use both a computer and phone, set up the **first** device with your GEDCOM before connecting the second.
+
+**No Play Store download is needed.** Fieldbook is a web app. You can also use it in the browser without adding an icon.
+
+---
+
 ## 1. Set up your first device
 
 1. Open Cemetery Fieldbook and choose **Start with my family tree** in **Getting Started**.
@@ -47,8 +62,7 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 
 **Sync ON** means automatic synchronization is enabled. **RETRYING** means a temporary connection issue. **PAUSED** means Fieldbook needs to verify or review a change; open **Sync needs attention** for instructions.
 
-You can reopen **Getting Started** at any time. For more, see the **Using Fieldbook** and **Help & Troubleshooting** pages (to be published).
-
 ---
+[Home](Home) · [Using Fieldbook](Using-Fieldbook) · [Help & Troubleshooting](Help-and-Troubleshooting)
 
-*Quick Start draft for Cemetery Fieldbook v7.23.8 · Screenshots are cropped from the real app and do not show private family-tree records. Exact public installation instructions will be added when the shareable release is ready. Platform combinations other than those listed above have not yet been verified.*
+*Screenshots show real Fieldbook screens and may show an earlier version. Tested with Family Tree Maker GEDCOMs, Chrome on Windows, Android, and optional OneDrive sync; other combinations have not yet been verified.*
