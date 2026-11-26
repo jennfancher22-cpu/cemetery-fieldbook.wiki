@@ -81,4 +81,4 @@ GraveHopper is designed to protect your visit tracking, photographs, and notes w
 
 ---
 
-*Screenshots are from real tested GraveHopper versions and contain no personal family-tree records. The page describes v7.23.8 behavior; interface labels may change in later releases.*
+*Screenshots are from real tested GraveHopper versions and contain no personal family-tree records. The page describes v7.23.9 behavior; interface labels may change in later releases.*
