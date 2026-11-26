@@ -1,25 +1,27 @@
-# Cemetery Fieldbook
+# GraveHopper
 
-Have you ever been traveling and wondered if you have any relatives buried near by? 
+*Your cemetery adventures, organized.*
 
-Or maybe on a slow weekend, you want to go cemetery hunting, but aren't sure where to start? 
+Have you ever been traveling and wondered if you have any relatives buried nearby?
 
-Well, that's what the Cemetery Fieldbook is all about!
+Or maybe on a slow weekend, you want to go cemetery hunting, but aren't sure where to start?
 
-**Find family graves, plan cemetery visits, and keep your fieldwork organized.**
+Well, that's what **GraveHopper** is all about!
 
-Cemetery Fieldbook uses a GEDCOM exported from your genealogy program to show burial records and family relationships. You can search for relatives and cemeteries, record plots and visits, attach photographs, and review changes to enter back into your family tree.
+Find family graves, plan cemetery visits, and keep your fieldwork organized.
 
-## Open Fieldbook
+GraveHopper uses a GEDCOM exported from your genealogy program to show burial records and family relationships. You can search for relatives and cemeteries, record plots and visits, attach photographs, and review changes to enter back into your family tree.
 
-**[Open Cemetery Fieldbook](https://jennfancher22-cpu.github.io/cemetery-fieldbook/)**
+## Open GraveHopper
 
-Fieldbook runs in your browser. You can also add it to your Android home screen; see **[Quick Start](Quick-Start)**.
+**[Open GraveHopper](https://jennfancher22-cpu.github.io/cemetery-fieldbook/)**
+
+GraveHopper runs in your browser. You can also install it on your Android home screen; see **[Quick Start](Quick-Start)**.
 
 ## Start here
 
 - **[Quick Start](Quick-Start)** — Open the app, add it to your phone, import your GEDCOM, and optionally set up a second device.
-- **[Using Fieldbook](Using-Fieldbook)** — Find burials, record fieldwork, attach photos, and update your family tree.
+- **[Using GraveHopper](Using-Fieldbook)** — Find burials, record fieldwork, attach photos, and update your family tree.
 - **[Help & Troubleshooting](Help-and-Troubleshooting)** — Understand sync status, backups, GEDCOM updates, and resets.
 
 ## What you'll need
@@ -28,8 +30,8 @@ Fieldbook runs in your browser. You can also add it to your Android home screen;
 - A device with a web browser.
 - **Optional:** A personal OneDrive account to synchronize multiple devices.
 
-**Privacy:** Your family-tree records stay in your device's Fieldbook data unless you choose cloud synchronization or backups. If you use OneDrive, Fieldbook stores readable JSON in your personal OneDrive app folder; Fieldbook does not encrypt it.
+**Privacy:** Your family-tree records stay in GraveHopper's data on your device unless you choose cloud synchronization or backups. If you use OneDrive, GraveHopper stores readable JSON in your personal OneDrive app folder; GraveHopper does not encrypt it.
 
 **Tested so far:** Family Tree Maker GEDCOMs, Chrome on Windows, Android, and optional OneDrive synchronization. Other genealogy programs, browsers, and iPhone/iPad have not yet been verified.
 
-*Fieldbook is under active development. See the app's version label for the installed release.*
+*GraveHopper is under active development. See the app's version label for the installed release.*
