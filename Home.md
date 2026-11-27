@@ -12,6 +12,12 @@ Find family graves, plan cemetery visits, and keep your fieldwork organized.
 
 GraveHopper uses a GEDCOM exported from your genealogy program to show burial records and family relationships. You can search for relatives and cemeteries, record plots and visits, attach photographs, and review changes to enter back into your family tree.
 
+### A note about your genealogy data
+
+GraveHopper works with the burial information already stored in your genealogy database. The more complete and accurate that information is, the more useful GraveHopper will be.
+
+Before importing your family tree, consider reviewing your burial records for missing cemetery names, locations, dates, and Find a Grave links. You don't need perfect data to get started, but completing these details will make searching, mapping, and planning cemetery visits much more effective.
+
 ## Open GraveHopper
 
 **[Open GraveHopper](https://jennfancher22-cpu.github.io/cemetery-fieldbook/)**
