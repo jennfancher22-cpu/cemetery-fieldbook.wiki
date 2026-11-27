@@ -13,6 +13,23 @@ A short guide to finding burial records, recording cemetery visits, and keeping 
 
 *Search controls in GraveHopper. The screenshot is from an earlier tested version; labels may vary slightly.*
 
+### Understanding your search results
+
+Your search results depend on the burial information imported from your genealogy database.
+
+Here are a few things to keep in mind:
+
+- Records without a cemetery name may not appear under a cemetery grouping.
+- Records with incomplete locations may be harder to identify or map.
+- Records without Find a Grave links won't have a direct memorial link available.
+- Cemeteries without saved GPS coordinates cannot be included in distance-based searches until coordinates are added.
+
+If something appears to be missing, check the person's burial information in your genealogy database.
+
+You can correct or add information in GraveHopper where appropriate, then use the Cemetery change log to transfer those changes back into your genealogy program.
+
+**Remember:** GraveHopper is a fieldwork companion to your genealogy database. Keeping your underlying burial information accurate and complete produces the best results.
+
 ## 2. Record a cemetery visit
 
 1. Find the person and open their burial record.
