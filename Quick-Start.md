@@ -17,6 +17,30 @@ Find family graves, keep track of cemetery visits, and record discoveries alongs
 
 **No Play Store download is needed.** GraveHopper is a web app. You can also use it in the browser without adding an icon.
 
+## Before you import: Prepare your burial information
+
+GraveHopper is only as useful as the burial information in your genealogy database. It organizes and displays the information you provide; it does not automatically research or fill in missing burial details.
+
+You can import incomplete records, but missing information may limit what GraveHopper can do with them.
+
+Before exporting your GEDCOM, consider reviewing your burial records for:
+
+- **Cemetery name:** Make sure the cemetery is identified whenever known. Records without a cemetery name cannot be grouped under the correct cemetery.
+- **Location:** Include the city or town, county, and state whenever possible. This helps identify cemeteries and distinguish locations with similar names.
+- **Find a Grave links:** Add the memorial URL when one is available. This gives you convenient access to the person's memorial information.
+- **Burial dates:** Record the burial date when known. Keep birth and death dates accurate as well.
+- **Duplicate or conflicting information:** Review duplicate burial entries and inconsistent cemetery names or locations.
+
+### What if my data isn't complete?
+
+Don't let incomplete records prevent you from getting started!
+
+GraveHopper can still be useful with partial information. You can continue improving your genealogy database over time and import an updated GEDCOM when you're ready.
+
+You can also add missing burial discoveries directly in GraveHopper and review those changes later when updating your genealogy database.
+
+**Our recommendation:** Start with the information you have, then improve it as your research progresses. Every cemetery name, location, and memorial link you add makes GraveHopper more useful.
+
 ---
 
 ## 1. Set up your first device
